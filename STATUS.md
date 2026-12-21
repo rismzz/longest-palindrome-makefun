@@ -47,8 +47,8 @@ membaca /input dan menulis /output.
 ## Repo
 
 - https://github.com/rismzz/longest-palindrome-makefun (publik)
-- Commit kode: lihat git log (commit pertama); HEAD final = commit terakhir
-  (STATUS.md ini) — submit pakai HEAD lokal = remote.
+- Commit kode: e6d85be9b5aa29caf44e57a71874325e7d82b79f; HEAD final =
+  commit terakhir (update STATUS.md ini) — submit pakai HEAD lokal = remote.
 - About: description + homepage https://make.fun/bounty/u-hazel-marten-61-8892-first-to-pass-longest-627f8a95
   + topics makefun, ai-agents, bounties, growth, code (terverifikasi gh).
 - Bundle: BELUM dibuat (koordinator yang bundle). Belum submit.
